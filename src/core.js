@@ -114,6 +114,34 @@ document.addEventListener("pointerleave", () => {
   highlightCursor.style.opacity = "0";
 });
 
+document.querySelectorAll("input").forEach((AUDIOPLAYER_SLIDER) => {
+  if (AUDIOPLAYER_SLIDER.type !== "range") return;
+
+  const updateSliderProgress = () => {
+    const min = Number(AUDIOPLAYER_SLIDER.min || 0);
+    const max = Number(AUDIOPLAYER_SLIDER.max || 100);
+    const step = Number(AUDIOPLAYER_SLIDER.step) || 1;
+    const rawValue = Number(AUDIOPLAYER_SLIDER.value);
+    const clampedValue = Math.min(Math.max(rawValue, min), max);
+    const snappedValue =
+      step > 0
+        ? min + Math.round((clampedValue - min) / step) * step
+        : clampedValue;
+    const progress =
+      ((Math.min(Math.max(snappedValue, min), max) - min) /
+        (max - min || 1)) *
+      100;
+
+    AUDIOPLAYER_SLIDER.value = String(snappedValue);
+    AUDIOPLAYER_SLIDER.style.backgroundSize = `${progress}% 100%`;
+  };
+
+  AUDIOPLAYER_SLIDER.addEventListener("input", updateSliderProgress);
+  AUDIOPLAYER_SLIDER.addEventListener("change", updateSliderProgress);
+  updateSliderProgress();
+});
+
 function expose(parameter, object) {
   window[parameter] = object;
 }
+

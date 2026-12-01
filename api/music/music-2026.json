@@ -114,7 +114,7 @@
   {
     "title": "Coconuts",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Coconuts.mp3",
     "picture": "artwork-2026/Coconuts.webp"
   },
@@ -138,6 +138,13 @@
     "album": "VJDY Direct - Official Soundtrack",
     "file": "Country Road.mp3",
     "picture": "artwork-2026/Country Road.webp"
+  },
+  {
+    "title": "Creative Dance",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Creative Dance.mp3",
+    "picture": "artwork-2026/Creative Dance.webp"
   },
   {
     "title": "Dancefloor",
@@ -168,6 +175,13 @@
     "picture": "artwork-2026/DeLora X Power Theme Song 2026.webp"
   },
   {
+    "title": "Direct Interview Time",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Direct Interview Time.mp3",
+    "picture": "artwork-2026/Direct Interview Time.webp"
+  },
+  {
     "title": "Direct Relaxation",
     "artist": "vjdyofficial",
     "album": "VJDY Direct - Official Soundtrack",
@@ -180,6 +194,13 @@
     "album": "VJDY Direct - Official Soundtrack",
     "file": "Direct Showcase.mp3",
     "picture": "artwork-2026/Direct Showcase.webp"
+  },
+  {
+    "title": "Direct Waltzy",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Direct Waltzy.mp3",
+    "picture": "artwork-2026/Direct Waltzy.webp"
   },
   {
     "title": "Discussion Savvy Afrobeat",
@@ -198,9 +219,16 @@
   {
     "title": "Display",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Display.mp3",
     "picture": "artwork-2026/Display.webp"
+  },
+  {
+    "title": "Electronic Direct",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Electronic Direct.mp3",
+    "picture": "artwork-2026/Electronic Direct.webp"
   },
   {
     "title": "Emergency!",
@@ -208,13 +236,6 @@
     "album": "The Power of Friendship Special Track",
     "file": "Emergency!.mp3",
     "picture": "artwork-2026/Emergency!.webp"
-  },
-  {
-    "title": "Ether Shake",
-    "artist": "vjdyofficial, Dr. MAD",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
-    "file": "Ether Shake.mp3",
-    "picture": "artwork-2026/Ether Shake.webp"
   },
   {
     "title": "Far Away",
@@ -229,6 +250,13 @@
     "album": "kimaleczandra, the internet savvy Series 2",
     "file": "Friendship Romantic.mp3",
     "picture": "artwork-2026/Friendship Romantic.webp"
+  },
+  {
+    "title": "Funky Nights",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Funky Nights.mp3",
+    "picture": "artwork-2026/Funky Nights.webp"
   },
   {
     "title": "Gotta Let U Go",
@@ -247,7 +275,7 @@
   {
     "title": "Happy Town Disco!",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Happy Town Disco!.mp3",
     "picture": "artwork-2026/Happy Town Disco!.webp"
   },
@@ -264,6 +292,13 @@
     "album": "kimaleczandra, the internet savvy Series 2",
     "file": "Island Man.mp3",
     "picture": "artwork-2026/Island Man.webp"
+  },
+  {
+    "title": "Jazzy Direct Jazzy",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Jazzy Direct Jazzy.mp3",
+    "picture": "artwork-2026/Jazzy Direct Jazzy.webp"
   },
   {
     "title": "Loving Each Other",
@@ -344,7 +379,7 @@
   },
   {
     "title": "On the Spot",
-    "artist": "vjdyofficial, m3gatron",
+    "artist": "vjdyofficial",
     "album": "VJDY Direct - Official Soundtrack",
     "file": "On the Spot.mp3",
     "picture": "artwork-2026/On the Spot.webp"
@@ -415,35 +450,56 @@
   {
     "title": "Recap Summer",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Recap Summer.mp3",
     "picture": "artwork-2026/Recap Summer.webp"
   },
   {
     "title": "Recap",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Recap.mp3",
     "picture": "artwork-2026/Recap.webp"
   },
   {
-    "title": "Romancing the Tone",
-    "artist": "vjdyofficial, Dr. MAD",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
-    "file": "Romancing the Tone.mp3",
-    "picture": "artwork-2026/Romancing the Tone.webp"
+    "title": "Reunited Direct",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Reunited Direct.mp3",
+    "picture": "artwork-2026/Reunited Direct.webp"
+  },
+  {
+    "title": "Reunited Friends at Direct",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Reunited Friends at Direct.mp3",
+    "picture": "artwork-2026/Reunited Friends at Direct.webp"
+  },
+  {
+    "title": "Road Trip Direct",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Road Trip Direct.mp3",
+    "picture": "artwork-2026/Road Trip Direct.webp"
+  },
+  {
+    "title": "Rush Hour",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Rush Hour.mp3",
+    "picture": "artwork-2026/Rush Hour.webp"
   },
   {
     "title": "Sad Future",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Sad Future.mp3",
     "picture": "artwork-2026/Sad Future.webp"
   },
   {
     "title": "Sad Moment",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Sad Moment.mp3",
     "picture": "artwork-2026/Sad Moment.webp"
   },
@@ -457,14 +513,14 @@
   {
     "title": "Situation in Sensation",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Situation in Sensation.mp3",
     "picture": "artwork-2026/Situation in Sensation.webp"
   },
   {
     "title": "Situation Revamped",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Situation Revamped.mp3",
     "picture": "artwork-2026/Situation Revamped.webp"
   },
@@ -485,16 +541,37 @@
   {
     "title": "Sunday Best",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
+    "album": "VJDY Direct - Official Soundtrack",
     "file": "Sunday Best.mp3",
     "picture": "artwork-2026/Sunday Best.webp"
   },
   {
     "title": "Supernova",
-    "artist": "",
-    "album": "",
+    "artist": "vjdyofficial",
+    "album": "Supernova by vjdyofficial",
     "file": "Supernova.mp3",
-    "picture": null
+    "picture": "artwork-2026/Supernova.webp"
+  },
+  {
+    "title": "Thai Direct Rising",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Thai Direct Rising.mp3",
+    "picture": "artwork-2026/Thai Direct Rising.webp"
+  },
+  {
+    "title": "Thailand Temple Dawn",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Thailand Temple Dawn.mp3",
+    "picture": "artwork-2026/Thailand Temple Dawn.webp"
+  },
+  {
+    "title": "Thanksgiving Day Funk",
+    "artist": "vjdyofficial",
+    "album": "Thanksgiving Day Funk by vjdyofficial",
+    "file": "Thanksgiving Day Funk.mp3",
+    "picture": "artwork-2026/Thanksgiving Day Funk.webp"
   },
   {
     "title": "The Birthday Song",
@@ -553,13 +630,6 @@
     "picture": "artwork-2026/Think About Me.webp"
   },
   {
-    "title": "Thinking",
-    "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
-    "file": "Thinking.mp3",
-    "picture": "artwork-2026/Thinking.webp"
-  },
-  {
     "title": "Unsa na Orasa (Instrumental)",
     "artist": "vjdyofficial, [RL] David",
     "album": "The Power of Friendship Special Track",
@@ -574,11 +644,18 @@
     "picture": "artwork-2026/Unsa na Orasa.webp"
   },
   {
-    "title": "VIsibility",
+    "title": "Visibility",
     "artist": "vjdyofficial",
-    "album": "VJDY Official Direct - Official Score Soundtrack",
-    "file": "VIsibility.mp3",
-    "picture": "artwork-2026/VIsibility.webp"
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "Visibility.mp3",
+    "picture": "artwork-2026/Visibility.webp"
+  },
+  {
+    "title": "VJDY Direct Theme Credits",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "VJDY Direct Theme Credits.mp3",
+    "picture": "artwork-2026/VJDY Direct Theme Credits.webp"
   },
   {
     "title": "VJDY Direct Theme Intro",
@@ -600,6 +677,13 @@
     "album": "VJDY Direct - Official Soundtrack",
     "file": "VJDY Direct Theme Short.mp3",
     "picture": "artwork-2026/VJDY Direct Theme Short.webp"
+  },
+  {
+    "title": "VJDY Direct Theme Transition",
+    "artist": "vjdyofficial",
+    "album": "VJDY Direct - Official Soundtrack",
+    "file": "VJDY Direct Theme Transition.mp3",
+    "picture": "artwork-2026/VJDY Direct Theme Transition.webp"
   },
   {
     "title": "What do you mean Background",
