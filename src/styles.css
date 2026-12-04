@@ -950,7 +950,7 @@ footer {
   display: flex;
   flex-direction: var(--footer-layout-direction);
   align-items: flex-start;
-  gap: var(--layout-gap);
+  gap: 16px;
   justify-content: space-between;
 
   .info_main {

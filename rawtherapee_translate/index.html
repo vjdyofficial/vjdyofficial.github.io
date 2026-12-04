@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Lightroom → RawTherapee Translator</title>
+    <link rel="stylesheet" href="/src/fonts.css">
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Lightroom → RawTherapee Translator</h1>
+      <div class="sub">
+        COLOR MIX · TEMP &amp; TINT · COLOR GRADING — ALL IN ONE
+      </div>
+      <div class="tabs" id="tabs">
+        <button class="tab on" data-t="mix">Color Mix → HSV Equalizer</button
+        ><button class="tab" data-t="wb">Temp &amp; Tint → White Balance</button
+        ><button class="tab" data-t="cg">Color Grading → Color Toning</button>
+      </div>
+
+      <!-- ============ 1. COLOR MIX ============ -->
+      <div class="tool on" id="t-mix">
+        <div class="grid">
+          <section class="panel">
+            <h2>1. Lightroom Color Mix</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Color</th>
+                  <th>Hue</th>
+                  <th>Saturation</th>
+                  <th>Luminance</th>
+                </tr>
+              </thead>
+              <tbody id="mIn"></tbody>
+            </table>
+            <div class="ctl">
+              <div class="box">
+                <label>Hue strength <output id="mhO">100%</output></label
+                ><input id="mh" type="range" min="0" max="200" value="100" />
+              </div>
+              <div class="box">
+                <label>Saturation strength <output id="msO">100%</output></label
+                ><input id="ms" type="range" min="0" max="200" value="100" />
+              </div>
+              <div class="box">
+                <label>Value strength <output id="mvO">100%</output></label
+                ><input id="mv" type="range" min="0" max="200" value="100" />
+              </div>
+            </div>
+            <div class="acts">
+              <button id="mReset">Reset all</button
+              ><button id="mEx">Load example</button>
+            </div>
+          </section>
+          <section class="panel">
+            <h2>2. RawTherapee HSV Equalizer</h2>
+            <div class="pills" id="mPills">
+              <button class="on" data-c="H">H · Hue</button
+              ><button data-c="S">S · Saturation</button
+              ><button data-c="V">V · Value</button>
+            </div>
+            <svg id="mG" class="g" viewBox="0 0 620 270"></svg>
+            <div style="overflow-x: auto">
+              <table class="r">
+                <thead>
+                  <tr>
+                    <th>Anchor</th>
+                    <th>H</th>
+                    <th>S</th>
+                    <th>V</th>
+                  </tr>
+                </thead>
+                <tbody id="mOut"></tbody>
+              </table>
+            </div>
+            <h3>
+              Curve points · <span id="mPT">H</span> (I = input hue, O = output,
+              LT/RT = tangents)
+            </h3>
+            <div style="overflow-x: auto">
+              <table class="r">
+                <thead>
+                  <tr>
+                    <th>Point</th>
+                    <th>I</th>
+                    <th>O</th>
+                    <th>LT</th>
+                    <th>RT</th>
+                  </tr>
+                </thead>
+                <tbody id="mPts"></tbody>
+              </table>
+            </div>
+            <div class="adv" style="margin-top: 10px">
+              <label
+                >Curve type<select id="mType">
+                  <option value="2">2 · with handles (LT/RT)</option>
+                  <option value="1">1 · linear (I/O only)</option>
+                </select></label
+              ><label
+                >Handle length<input
+                  type="number"
+                  id="mHan"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                  value="0.35"
+                  style="width: 100%"
+              /></label>
+            </div>
+            <div class="acts">
+              <button class="pri" id="mRtc">Export RTC (active)</button
+              ><button id="mRtcA">Export RTC (H, S, V)</button
+              ><button id="mPp3">Copy PP3</button
+              ><button id="mCopy">Copy values</button
+              ><button id="mJson">Export JSON</button>
+            </div>
+            <div class="warn">
+              Approximate: the 8 Lightroom bands are resampled onto 6
+              RawTherapee hue anchors (0.5 = neutral on the curve). The RTC/PP3
+              text follows RawTherapee's flat-curve format (type; I; O; LT; RT)
+              but is unverified across versions. Fine-tune in RawTherapee.
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ 2. TEMP & TINT ============ -->
+      <div class="tool" id="t-wb">
+        <div class="grid">
+          <section class="panel">
+            <h2>1. Lightroom Temp &amp; Tint (−100…+100)</h2>
+            <div class="row">
+              <div class="rt">
+                <span>Temperature</span
+                ><input
+                  id="wT"
+                  type="number"
+                  min="-100"
+                  max="100"
+                  value="0"
+                  style="width: 84px" />
+              </div>
+              <div class="sl">
+                <span class="dot" style="background: #1a2bd8"></span
+                ><input
+                  id="wTs"
+                  type="range"
+                  min="-100"
+                  max="100"
+                  value="0" /><span
+                  class="dot"
+                  style="background: #e6d31a"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="rt">
+                <span>Tint</span
+                ><input
+                  id="wN"
+                  type="number"
+                  min="-100"
+                  max="100"
+                  value="0"
+                  style="width: 84px" />
+              </div>
+              <div class="sl">
+                <span class="dot" style="background: #d63fc0"></span
+                ><input
+                  id="wNs"
+                  type="range"
+                  min="-100"
+                  max="100"
+                  value="0" /><span
+                  class="dot"
+                  style="background: #18c01a"></span>
+              </div>
+              <div class="muted">Lightroom Tint: − = green, + = magenta</div>
+            </div>
+            <h3>Reference &amp; calibration</h3>
+            <div class="adv">
+              <label
+                >RawTherapee as-shot Temp (K)<input
+                  id="wRT"
+                  type="number"
+                  value="6600" /></label
+              ><label
+                >RawTherapee as-shot Tint<input
+                  id="wRN"
+                  type="number"
+                  step="0.001"
+                  value="0.950"
+              /></label>
+              <label
+                >Mired per LR Temp unit<input
+                  id="wM"
+                  type="number"
+                  step="0.1"
+                  value="2" /></label
+              ><label
+                >Tint factor at LR ±100 (×)<input
+                  id="wK"
+                  type="number"
+                  step="0.05"
+                  value="1.5"
+              /></label>
+            </div>
+            <p class="muted">
+              Defaults use the RawTherapee values from your screenshot (6600 K /
+              0.950); Lightroom 0 / 0 returns them unchanged.
+            </p>
+            <div class="acts"><button id="wReset">Reset</button></div>
+          </section>
+          <section class="panel">
+            <h2>2. RawTherapee White Balance</h2>
+            <div class="row">
+              <div class="rt">
+                <span>Temperature</span><span class="big" id="wOT">6600</span>
+              </div>
+              <div class="sl">
+                <span class="dot" style="background: #1a2bd8"></span>
+                <div
+                  class="bar"
+                  style="background: linear-gradient(90deg, #2d62b8, #c9a735)">
+                  <i id="wBT"></i>
+                </div>
+                <span class="dot" style="background: #e6d31a"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="rt">
+                <span>Tint</span><span class="big" id="wON">0.950</span>
+              </div>
+              <div class="sl">
+                <span class="dot" style="background: #d63fc0"></span>
+                <div
+                  class="bar"
+                  style="background: linear-gradient(90deg, #8a3f86, #3f8a4a)">
+                  <i id="wBN"></i>
+                </div>
+                <span class="dot" style="background: #18c01a"></span>
+              </div>
+              <div class="muted">
+                RawTherapee: lower = magenta, higher = green (range 0.2–2.5)
+              </div>
+            </div>
+            <div class="box muted" id="wD"></div>
+            <div class="acts">
+              <button class="pri" id="wCopy">Copy values</button
+              ><button id="wPp3">Copy PP3 section</button
+              ><button id="wJson">Export JSON</button>
+            </div>
+            <div class="warn">
+              Approximate: Temperature moves in mireds (1,000,000 ÷ K) and Tint
+              exponentially, relative to the as-shot reference. Different
+              engines and camera profiles mean this is a starting point, not an
+              exact conversion.
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ 3. COLOR GRADING ============ -->
+      <div class="tool" id="t-cg">
+        <div class="grid">
+          <section class="panel">
+            <h2>1. Lightroom Color Grading</h2>
+            <div class="zones" id="cZones">
+              <button class="on" data-z="shadows">Shadows</button
+              ><button data-z="midtones">Midtones</button
+              ><button data-z="highlights">Highlights</button>
+            </div>
+            <canvas id="cW" width="360" height="360"></canvas>
+            <div class="muted" style="text-align: center">
+              Click or drag inside the wheel.
+            </div>
+            <div class="row" style="margin-top: 12px">
+              <div class="rt">
+                <span>Hue</span
+                ><input
+                  id="cH"
+                  type="number"
+                  min="0"
+                  max="359"
+                  value="220"
+                  style="width: 70px" />
+              </div>
+              <input
+                id="cHs"
+                type="range"
+                min="0"
+                max="359"
+                value="220"
+                style="width: 100%" />
+            </div>
+            <div class="row">
+              <div class="rt">
+                <span>Saturation</span
+                ><input
+                  id="cS"
+                  type="number"
+                  min="0"
+                  max="100"
+                  value="25"
+                  style="width: 70px" />
+              </div>
+              <input
+                id="cSs"
+                type="range"
+                min="0"
+                max="100"
+                value="25"
+                style="width: 100%" />
+            </div>
+            <div class="ctl" style="grid-template-columns: 1fr 1fr">
+              <div class="box">
+                <label
+                  >Blending
+                  <input
+                    id="cB"
+                    type="number"
+                    min="0"
+                    max="100"
+                    value="50" /></label
+                ><input id="cBs" type="range" min="0" max="100" value="50" />
+              </div>
+              <div class="box">
+                <label
+                  >Balance
+                  <input
+                    id="cL"
+                    type="number"
+                    min="-100"
+                    max="100"
+                    value="0" /></label
+                ><input id="cLs" type="range" min="-100" max="100" value="0" />
+              </div>
+            </div>
+            <div class="acts"><button id="cReset">Reset</button></div>
+          </section>
+          <section class="panel">
+            <h2>2. RawTherapee Color Toning</h2>
+            <div class="pills" id="cM"></div>
+            <div id="cOut" class="mgrid"></div>
+            <p class="muted" id="cNote"></p>
+            <div class="box" style="margin-top: 10px">
+              <label
+                >Strength (Color Balance / Saturation 2 Colors)
+                <output id="cStO">50</output></label
+              ><input id="cSt" type="range" min="0" max="100" value="50" />
+            </div>
+            <div class="acts">
+              <button class="pri" id="cCopy">Copy values</button
+              ><button id="cJson">Export JSON</button>
+            </div>
+            <div class="warn">
+              Approximate: Lightroom's wheels and RawTherapee's seven Color
+              Toning methods work differently. Midtones are only used by Color
+              Balance, the curve methods and Color Correction Regions; the Grid,
+              RGB Sliders and Saturation 2 Colors only have shadow and highlight
+              controls. Tune by eye.
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
