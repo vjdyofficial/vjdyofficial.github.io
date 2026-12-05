@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/fonts.css" title="Fonts" />
+
+    <script src="/src/core.js" defer></script>
+    <script src="lutCreatorJs.js" defer></script>
+    <script src="index.js" defer></script>
+
+    <link rel="icon" href="./favicon.ico" />
+    <title>LookUp Table Creator</title>
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav_layout">
+        <span>
+          <button
+            type="button"
+            class="back-button"
+            onclick="
+              history.length > 1
+                ? history.back()
+                : (window.location.href = window.location.origin)
+            ">
+            <img
+              src="/assets/icons/arrow_back.svg"
+              class="tint"
+              alt="Instagram" />
+          </button>
+          <img
+            alt="Logo"
+            src="/assets/logo/tasteofcolors.svg"
+            height="40px"
+            style="cursor: pointer; -webkit-user-drag: auto"
+            onclick="window.location.href = window.location.origin" />
+        </span>
+      </div>
+    </nav>
+    <header>
+      <div class="MNS_AREA_1">
+        <h1>
+          Look-Up Table<br />
+          Creator
+        </h1>
+      </div>
+    </header>
+    <main class="app_container">
+      <div class="FFBEDF2242">
+        <canvas
+          id="LUTCREATOR_CANVAS"
+          class="DFER2146"
+          width="320"
+          height="320"></canvas>
+      </div>
+      <div class="DFFEF34435">
+        <h3 class="MAIN_PAGE_DECORATIVE">Create HALD</h3>
+        <span>
+          <button id="LUTCREATOR_GENERATE">Generate</button>
+
+          <hr class="spacer" />
+
+          <label for="LUTCREATOR_HALDSIZE">HALD Size</label>
+          <select id="LUTCREATOR_HALDSIZE">
+            <option value="25">25</option>
+            <option value="64" selected>64</option>
+            <option value="144">144</option>
+            <option value="256">256</option>
+          </select>
+        </span>
+        <span>
+          <input type="checkbox" id="LUTCREATOR_CHECKBOX" />
+          <label for="LUTCREATOR_CHECKBOX">Reference Resolution</label>
+
+          <hr class="spacer" />
+
+          <label for="LUTCREATOR_RESOLUTION">Resolution</label>
+          <select id="LUTCREATOR_RESOLUTION">
+            <option value="320">320</option>
+            <option value="640">640</option>
+            <option value="1280" selected>1280</option>
+            <option value="1920">1920</option>
+            <option value="2560">2560</option>
+          </select>
+        </span>
+
+        <h3 class="MAIN_PAGE_DECORATIVE">Create .CUBE File</h3>
+        <span>
+          <button id="LUTCREATOR_EXPORT">Convert from file</button>
+          <hr class="spacer" />
+
+          <label for="LUTCREATOR_TITLE">Title</label>
+          <input
+            type="text"
+            id="LUTCREATOR_TITLE"
+            placeholder="LUT Name"
+            value="lutCreatorJs" />
+        </span>
+      </div>
+    </main>
+
+    <main>
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">What is LUT?</h2>
+        <p>
+          A Look-Up Table (LUT) is a file containing math instructions to
+          replace a color by another one. This process is done pixel by pixel,
+          that gives a very high accuracy.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">What is HALD?</h2>
+        <p>
+          A HALD is a 3D LUT converted into 2D image as JPG or PNG file. The
+          HALD is a pattern containing all color values (pixels) for a specific
+          size of grid. Bigger is the grid, better color accuracy is the output
+          generated LUT.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">Take note</h2>
+        <ul>
+          <li>
+            The .CUBE file will be downloaded to your device. You can use it in
+            any video editing software that supports LUTs.
+          </li>
+          <li>
+            The .CUBE file will be generated based on the HALD image you
+            created. Make sure to generate the HALD image first before
+            converting it to .CUBE file.
+          </li>
+          <li>
+            Make sure to enter a title for the .CUBE file before converting it.
+            The title will be used as the filename for the .CUBE file.
+          </li>
+          <li>
+            A Look-Up Table (LUT) can only affect colors, contrast, brightness,
+            gamma, etc. So you can't add grain, noise reduction, vignetting,
+            sharpen or any other dynamic effects. If you apply this kind of
+            elements on the PNG HALD, the output LUT may be corrupted!
+          </li>
+          <li>
+            If you are using InShot to get the pre-made color filters, make sure
+            to adjust the scale since it has a offset on the color values. The
+            LUT generated from InShot filters may not be accurate if the scale
+            is not set to 100%. having offset on the color values will result in
+            a corrupted LUT (as seen on Davinci Resolve).
+          </li>
+          <li>
+            If the generated HALD Size was exported and resize to higher one,
+            (e.g. 1920 into 2048), this still works but be sure not to have
+            offset on it. <em>see list 5.</em>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">Tips</h2>
+        <ul>
+          <li>
+            You can use the generated HALD image to create your own LUTs by
+            applying color grading to it in any photo editing software.
+          </li>
+          <li>
+            You can use the generated HALD image to create LUTs from your
+            favorite Lightroom, RawTherapee, or RapidRaw Presets by applying the
+            preset to the HALD image and then converting it to .CUBE file.
+          </li>
+          <li>
+            No need to generate the HALD image every time you want to create a
+            LUT. You can use the same HALD image to create multiple LUTs by
+            applying different color grading to it.
+          </li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">About this tool</h2>
+        <p>
+          This tool is created by me. Free and open-source. no ads, no tracking,
+          no data collection. privacy friendly. You can use this tool to create
+          LUTs for your personal or commercial projects. You can also modify the
+          source code to suit your needs. If you have any questions or
+          suggestions, feel free to contact me.
+        </p>
+      </section>
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">Powered by</h2>
+        <p>
+          This tool is powered by VJDY TrueScene, VJDY Taste of Colors, and
+          LutCreator.js, a JavaScript library that allows you to create LUTs
+          from HALD images. The library is open-source and can be found on
+          GitHub.
+        </p>
+      </section>
+      <section>
+        <h2 class="MAIN_PAGE_HEADLINE">The LutCreator.js</h2>
+        <p>
+          This library is the modified version of the original LutCreator.js
+          created by SirSerch on GitHub but with some modifications to make it
+          more user-friendly and easier to use such as adding the Title, setting Reference
+          Resolution and more optimized render to prevent the browser rendering
+          from stuck in the loop. You can find the original library
+          <a href="https://github.com/SirSerch/lut-creator-js" target="_blank"
+            >here</a
+          >. or visit the
+          <a href="https://sirserch.github.io/lut-creator-js/" target="_blank"
+            >demo page</a
+          >.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <script src="/src/footer.js"></script>
+    </footer>
+  </body>
+</html>
