@@ -56,13 +56,17 @@
           width="320"
           height="320"></canvas>
       </div>
+      <div class="FFBEDF2242">
+        <img src="/assets/preview.webp" id="photo" style="display: none !important;"/>
+        <canvas
+          id="LUTCREATOR_CANVAS2"
+          class="DFER2146"
+          width="320"
+          height="320"></canvas>
+      </div>
       <div class="DFFEF34435">
-        <h3 class="MAIN_PAGE_DECORATIVE">Create HALD</h3>
+        <h3 class="MAIN_PAGE_DECORATIVE">Properties</h3>
         <span>
-          <button id="LUTCREATOR_GENERATE">Generate</button>
-
-          <hr class="spacer" />
-
           <label for="LUTCREATOR_HALDSIZE">HALD Size</label>
           <select id="LUTCREATOR_HALDSIZE">
             <option value="25">25</option>
@@ -72,11 +76,6 @@
           </select>
         </span>
         <span>
-          <input type="checkbox" id="LUTCREATOR_CHECKBOX" />
-          <label for="LUTCREATOR_CHECKBOX">Reference Resolution</label>
-
-          <hr class="spacer" />
-
           <label for="LUTCREATOR_RESOLUTION">Resolution</label>
           <select id="LUTCREATOR_RESOLUTION">
             <option value="320">320</option>
@@ -85,19 +84,27 @@
             <option value="1920">1920</option>
             <option value="2560">2560</option>
           </select>
+
+          <hr class="spacer" />
+          <input type="checkbox" id="LUTCREATOR_CHECKBOX" />
+          <label for="LUTCREATOR_CHECKBOX">Reference Resolution</label>
         </span>
 
-        <h3 class="MAIN_PAGE_DECORATIVE">Create .CUBE File</h3>
         <span>
-          <button id="LUTCREATOR_EXPORT">Convert from file</button>
-          <hr class="spacer" />
-
           <label for="LUTCREATOR_TITLE">Title</label>
           <input
             type="text"
             id="LUTCREATOR_TITLE"
             placeholder="LUT Name"
             value="lutCreatorJs" />
+        </span>
+
+        <span>
+          <button id="LUTCREATOR_GENERATE" style="width: 100%;">Generate Raw HALD</button>
+          <button id="LUTCREATOR_EXPORT" style="width: 100%;">Import Colored HALD</button>
+        </span>
+        <span>
+          <button id="LUTCREATOR_DOWNLOAD" style="width: 100%;">Download Cube File</button>
         </span>
       </div>
     </main>
