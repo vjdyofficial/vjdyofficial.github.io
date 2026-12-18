@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="100%" height="100%" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g>
+        <clipPath id="_clip1">
+            <rect x="0" y="0" width="100" height="100"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <path d="M24.4,100C21.595,100 19.194,99.001 17.196,97.004C15.199,95.006 14.2,92.605 14.2,89.8L14.2,8.2C14.2,5.395 15.199,2.994 17.196,0.996C19.194,-1.001 21.595,-2 24.4,-2L65.2,-2L95.8,28.6L95.8,89.8C95.8,92.605 94.802,95.006 92.804,97.004C90.807,99.001 88.405,100 85.6,100L24.4,100ZM60.1,33.7L85.6,33.7L60.1,8.2L60.1,33.7Z" style="fill:rgb(141,163,96);fill-rule:nonzero;"/>
+            <path d="M10,6.463L85.073,6.463C87.835,6.463 90.073,8.702 90.073,11.463L90.073,89.025C90.073,91.786 87.835,94.025 85.073,94.025L10,94.025C7.238,94.025 5,91.786 5,89.025L5,11.463C5,8.702 7.238,6.463 10,6.463Z" style="fill:url(#_Linear2);fill-rule:nonzero;stroke:url(#_Linear3);stroke-width:2px;"/>
+        </g>
+    </g>
+    <g>
+        <g transform="matrix(1,0,0,1,-10.992792,-4.269332)">
+            <circle cx="26.5" cy="22.5" r="7.5" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,16.505405,18.514224)">
+            <circle cx="-0" cy="0" r="7.674" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,17.501723,18.803891)">
+            <circle cx="-0" cy="0" r="7.847" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,18.49574,19.100867)">
+            <circle cx="-0" cy="0" r="8.021" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,19.487297,19.405443)">
+            <circle cx="-0" cy="0" r="8.194" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,20.47623,19.717917)">
+            <circle cx="-0" cy="0" r="8.368" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,21.462185,20.039102)">
+            <circle cx="-0" cy="0" r="8.542" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,22.444668,20.370126)">
+            <circle cx="-0" cy="0" r="8.715" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,23.423436,20.711326)">
+            <circle cx="-0" cy="0" r="8.889" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,24.397999,21.063661)">
+            <circle cx="-0" cy="0" r="9.062" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,25.367788,21.428179)">
+            <circle cx="-0" cy="0" r="9.236" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,26.332145,21.806028)">
+            <circle cx="-0" cy="0" r="9.41" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,27.290109,22.198902)">
+            <circle cx="-0" cy="0" r="9.583" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,28.240675,22.608366)">
+            <circle cx="-0" cy="0" r="9.757" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,29.182884,23.035671)">
+            <circle cx="-0" cy="0" r="9.931" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,30.114631,23.484112)">
+            <circle cx="-0" cy="0" r="10.104" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,31.034396,23.955338)">
+            <circle cx="-0" cy="0" r="10.278" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,31.939356,24.452931)">
+            <circle cx="-0" cy="0" r="10.451" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,32.825923,24.980905)">
+            <circle cx="-0" cy="0" r="10.625" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,33.689555,25.543668)">
+            <circle cx="-0" cy="0" r="10.799" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,34.524539,26.145931)">
+            <circle cx="-0" cy="0" r="10.972" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,35.321347,26.795227)">
+            <circle cx="-0" cy="0" r="11.146" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.069025,27.49748)">
+            <circle cx="-0" cy="0" r="11.319" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.750295,28.260631)">
+            <circle cx="-0" cy="0" r="11.493" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.344634,29.088958)">
+            <circle cx="-0" cy="0" r="11.667" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.825912,29.982803)">
+            <circle cx="-0" cy="0" r="11.84" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.167798,30.933336)">
+            <circle cx="-0" cy="0" r="12.014" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.354185,31.920852)">
+            <circle cx="-0" cy="0" r="12.188" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.402152,32.564344)">
+            <circle cx="-0" cy="0" r="12.361" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.42809,32.705445)">
+            <circle cx="-0" cy="0" r="12.535" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.4504,32.852515)">
+            <circle cx="-0" cy="0" r="12.708" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.46871,33.005835)">
+            <circle cx="-0" cy="0" r="12.882" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.482639,33.165702)">
+            <circle cx="-0" cy="0" r="13.056" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.491799,33.332438)">
+            <circle cx="-0" cy="0" r="13.229" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.495791,33.506388)">
+            <circle cx="-0" cy="0" r="13.403" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.494205,33.687928)">
+            <circle cx="-0" cy="0" r="13.576" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.486615,33.877473)">
+            <circle cx="-0" cy="0" r="13.75" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.472566,34.075474)">
+            <circle cx="-0" cy="0" r="13.924" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.450744,34.282226)">
+            <circle cx="-0" cy="0" r="14.097" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.421432,34.49845)">
+            <circle cx="-0" cy="0" r="14.271" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.3839,34.724706)">
+            <circle cx="-0" cy="0" r="14.444" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.336864,34.961451)">
+            <circle cx="-0" cy="0" r="14.618" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.280368,35.209633)">
+            <circle cx="-0" cy="0" r="14.792" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.212991,35.469842)">
+            <circle cx="-0" cy="0" r="14.965" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.134202,35.743081)">
+            <circle cx="-0" cy="0" r="15.139" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.043172,36.030411)">
+            <circle cx="-0" cy="0" r="15.313" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.938808,36.332958)">
+            <circle cx="-0" cy="0" r="15.486" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.820013,36.652045)">
+            <circle cx="-0" cy="0" r="15.66" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.685137,36.988972)">
+            <circle cx="-0" cy="0" r="15.833" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.534282,37.346175)">
+            <circle cx="-0" cy="0" r="16.007" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.365577,37.725504)">
+            <circle cx="-0" cy="0" r="16.181" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,37.177562,38.12941)">
+            <circle cx="-0" cy="0" r="16.354" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.968595,38.560733)">
+            <circle cx="-0" cy="0" r="16.528" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.737926,39.023401)">
+            <circle cx="-0" cy="0" r="16.701" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.483767,39.521492)">
+            <circle cx="-0" cy="0" r="16.875" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.205936,40.060841)">
+            <circle cx="-0" cy="0" r="17.049" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,35.902643,40.6474)">
+            <circle cx="-0" cy="0" r="17.222" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,35.574972,41.289937)">
+            <circle cx="-0" cy="0" r="17.396" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,35.224474,41.998843)">
+            <circle cx="-0" cy="0" r="17.569" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,34.85539,42.787459)">
+            <circle cx="-0" cy="0" r="17.743" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,34.478167,43.673636)">
+            <circle cx="-0" cy="0" r="17.917" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,34.111329,44.67962)">
+            <circle cx="-0" cy="0" r="18.09" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,33.789879,45.8329)">
+            <circle cx="-0" cy="0" r="18.264" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,33.575897,47.16294)">
+            <circle cx="-0" cy="0" r="18.438" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,33.572329,48.689526)">
+            <circle cx="-0" cy="0" r="18.611" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,33.917486,50.39878)">
+            <circle cx="-0" cy="0" r="18.785" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,34.741297,52.231902)">
+            <circle cx="-0" cy="0" r="18.958" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,36.121567,54.119682)">
+            <circle cx="-0" cy="0" r="19.132" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,38.097464,56.032543)">
+            <circle cx="-0" cy="0" r="19.306" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,40.730176,57.981824)">
+            <circle cx="-0" cy="0" r="19.479" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,44.137293,60.008853)">
+            <circle cx="-0" cy="0" r="19.653" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,48.527574,62.171522)">
+            <circle cx="-0" cy="0" r="19.826" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+        <g transform="matrix(0.930233,0,0,0.930233,-10.405422,-5.681444)">
+            <circle cx="69.5" cy="75.5" r="21.5" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:1.08px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        </g>
+    </g>
+    <g transform="matrix(1.255814,0,0,1.255814,-20.033329,-26.262839)">
+        <circle cx="69.5" cy="75.5" r="21.5" style="fill:rgb(54,113,211);stroke:rgb(40,64,104);stroke-width:0.8px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-6,-2)">
+        <circle cx="62" cy="66" r="10" style="fill:white;"/>
+        <clipPath id="_clip4">
+            <circle cx="62" cy="66" r="10"/>
+        </clipPath>
+        <g clip-path="url(#_clip4)">
+            <g transform="matrix(0.764706,0,0,0.764706,21.823529,17.294118)">
+                <circle cx="54.5" cy="56.5" r="8.5"/>
+            </g>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,27,-5)">
+        <g transform="matrix(1,0,0,1,-6,-2)">
+            <circle cx="62" cy="66" r="10" style="fill:white;"/>
+            <g>
+                <clipPath id="_clip5">
+                    <circle cx="62" cy="66" r="10"/>
+                </clipPath>
+                <g clip-path="url(#_clip5)">
+                    <g transform="matrix(0.764706,0,0,0.764706,21.823529,17.294118)">
+                        <circle cx="54.5" cy="56.5" r="8.5"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(65.04125,105.02117,-105.02117,65.04125,3.99975,3.64783)"><stop offset="0" style="stop-color:rgb(223,255,147);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(143,219,217);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,89.56124,-89.56124,0,47.5366,5.46326)"><stop offset="0" style="stop-color:rgb(188,188,188);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(102,102,102);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
