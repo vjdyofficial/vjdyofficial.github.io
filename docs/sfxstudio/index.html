@@ -2,21 +2,473 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About VJDY FM Sound Effects Studio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="about.css" />
-    <link rel="stylesheet" href="/src/fonts.css" />
-    <script src="index.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learn to use VJDY FM Sound Effects Studio for live sound, media playback, looping, surround audio, and teleprompting."
+    />
+    <link rel="icon" href="../../favicon.ico" />
+    <link rel="stylesheet" href="../../src/fonts.css" />
+    <link rel="stylesheet" href="./guide.css" />
+    <title>Sound Effects Studio Guide | VJDY Official Pictures</title>
   </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../../" aria-label="VJDY Official Pictures home">
+        <img src="./images/icon-dark.svg" alt="" />
+        <span>VJDY Official Pictures</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../explore.html">Explore</a>
+        <a href="https://github.com/vjdyofficial/SoundEffectsStudio">GitHub</a>
+      </nav>
+    </header>
 
-  <body class="transparent">
-    <div
-      style="position: relative; width: 100%; height: 100vh"
-      class="splash-image">
-      <img src="images/icon-dark.svg" class="logo_about" />
-      <div class="about" id="markdowncontent">
-      </div>
+    <div class="page">
+      <aside class="contents">
+        <p class="eyebrow">USER GUIDE</p>
+        <h2>Sound Effects Studio</h2>
+        <nav aria-label="On this page">
+          <a href="#overview">Overview</a>
+          <a href="#install">Install and prepare</a>
+          <a href="#workspace">Workspace</a>
+          <a href="#sampler">Sampler and sounds</a>
+          <a href="#media">Audio and video decks</a>
+          <a href="#presentation">Captions and teleprompter</a>
+          <a href="#looper">Looper and waveform view</a>
+          <a href="#audio">Audio controls</a>
+          <a href="#show-control">Live show controls and OBS</a>
+          <a href="#shortcuts">Keyboard shortcuts</a>
+          <a href="#troubleshooting">Troubleshooting</a>
+        </nav>
+        <a class="download-link" href="https://github.com/vjdyofficial/SoundEffectsStudio/releases/latest">
+          Download the app <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+
+      <main>
+        <section class="hero" id="overview">
+          <p class="eyebrow">LIVE AUDIO · MEDIA · SHOW CONTROL</p>
+          <h1>Sound Effects Studio</h1>
+          <p class="intro">
+            A Windows desktop workstation for triggering sound effects, playing
+            audio and video, controlling live audio, and running presentations.
+            Use it for events, broadcasts, and other live productions.
+          </p>
+          <div class="hero-links">
+            <a class="button primary" href="#install">Get started</a>
+            <a class="button" href="https://github.com/vjdyofficial/SoundEffectsStudio">View the project</a>
+            <a class="button" href="https://github.com/vjdyofficial/SoundEffectsStudioSFXPack/releases/latest">Get the sound pack</a>
+          </div>
+          <div class="feature-row" aria-label="Highlights">
+            <span>Sampler</span>
+            <span>Audio and video decks</span>
+            <span>Surround controls</span>
+            <span>Looper and teleprompter</span>
+          </div>
+          <figure class="hero-art">
+            <img src="./images/welcome.svg" alt="" />
+          </figure>
+        </section>
+
+        <section id="install">
+          <p class="eyebrow">01 / SETUP</p>
+          <h2>Install and prepare</h2>
+          <ol class="steps">
+            <li>
+              <strong>Install the Windows app</strong>
+              <p>
+                Download the latest installer from
+                <a href="https://github.com/vjdyofficial/SoundEffectsStudio/releases/latest">Releases</a>,
+                run it, then launch Sound Effects Studio from the Start menu or
+                desktop shortcut.
+              </p>
+            </li>
+            <li>
+              <strong>Install the sampler pack</strong>
+              <p>
+                Open the <b>Sampler</b> workbench and choose
+                <b>Install Pack</b> or <b>Install or Update Pack</b>. Confirm
+                the download when prompted. The pack is published separately
+                from the app.
+              </p>
+            </li>
+            <li>
+              <strong>Check your audio output</strong>
+              <p>
+                Connect and select the speakers or audio interface you intend
+                to use. Open <b>Settings → Audio → Input and Output</b> to
+                select input and output devices.
+              </p>
+            </li>
+          </ol>
+          <div class="note">
+            <strong>System requirements from the project README</strong>
+            <p>
+              Windows 10 version 1809 (64-bit) or later, a dual-core 2.0 GHz
+              processor, 8 GB RAM, 500 MB free disk space, and a 1440×900
+              display are listed as minimum requirements. The README recommends
+              16 GB RAM, an SSD, a 1920×1080 display, and WebGL 2.0 graphics
+              support for a larger workspace.
+            </p>
+          </div>
+        </section>
+
+        <section id="workspace">
+          <p class="eyebrow">02 / ORIENTATION</p>
+          <h2>Explore the workspace</h2>
+          <div class="workspace-grid">
+            <article class="card">
+              <span class="card-index">01</span>
+              <h3>Workbench</h3>
+              <p>
+                Switch between Sampler, Looper, Program, Waveform Spectator,
+                and Teleprompter Script Editor.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-index">02</span>
+              <h3>Left-side panels</h3>
+              <p>
+                Open media decks, captions, Image Show, Announcer, and the
+                teleprompter alongside the workbench.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-index">03</span>
+              <h3>Right-side controls</h3>
+              <p>
+                Monitor signal level and adjust source levels, mixing, audio
+                effects, and surround channels.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-index">04</span>
+              <h3>Status and transport</h3>
+              <p>
+                Check session and system status, monitor active decks, and
+                access recording and playback controls.
+              </p>
+            </article>
+          </div>
+          <div class="image-grid">
+            <figure>
+              <img src="./images/guide/title-bar.png" alt="Sound Effects Studio title bar with system, audio, and visualizer indicators" loading="lazy" />
+              <figcaption>Title bar</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/guide/status-bar.png" alt="Sound Effects Studio status bar with audio session and channel information" loading="lazy" />
+              <figcaption>Status bar</figcaption>
+            </figure>
+            <figure class="wide">
+              <img src="./images/guide/media-bar.png" alt="Audio and media deck transport controls" loading="lazy" />
+              <figcaption>Audio and media transport</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="sampler">
+          <p class="eyebrow">03 / PLAY SOUNDS</p>
+          <h2>Sampler and sound effects</h2>
+          <p>
+            The Sampler workbench contains sound-effect and music-score pads.
+            Load the separate sampler pack to populate the library, then click
+            a pad to play its sound. Sampler buttons are color-coded by category;
+            the exact tint can vary with the app theme.
+          </p>
+          <div class="two-column">
+            <div>
+              <h3>Load or update the pack</h3>
+              <ol class="compact-steps">
+                <li>Open the Sampler workbench.</li>
+                <li>Choose <b>Install Pack</b> or <b>Install or Update Pack</b>.</li>
+                <li>Confirm and let the download finish.</li>
+              </ol>
+              <p class="muted">
+                You can also download the
+                <a href="https://github.com/vjdyofficial/SoundEffectsStudioSFXPack/releases/latest">sampler pack from its releases page</a>.
+              </p>
+            </div>
+            <figure>
+              <img src="./images/guide/sampler-workbench.png" alt="Sampler workbench with categorized sound buttons" loading="lazy" />
+              <figcaption>Sampler workbench</figcaption>
+            </figure>
+          </div>
+          <div class="image-grid">
+            <figure>
+              <img src="./images/guide/install-pack-1.png" alt="Sampler pack installation entry point" loading="lazy" />
+              <figcaption>Open the pack installer</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/guide/install-pack-2.png" alt="Sampler pack installation options" loading="lazy" />
+              <figcaption>Choose install or update</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/guide/install-pack-3.png" alt="Sampler pack download progress" loading="lazy" />
+              <figcaption>Wait for the pack to finish loading</figcaption>
+            </figure>
+          </div>
+          <div class="note">
+            <strong>Sampler keys</strong>
+            <p>
+              With the Sampler workbench active, use the displayed keybinds to
+              trigger assigned pads. To assign a pad, hold
+              <kbd>Ctrl</kbd> and right-click its button.
+            </p>
+          </div>
+        </section>
+
+        <section id="media">
+          <p class="eyebrow">04 / PLAY MEDIA</p>
+          <h2>Audio and video decks</h2>
+          <p>
+            The audio decks and media decks are separate work areas. Use audio
+            decks <b>A–D</b> for audio playback and media decks <b>A–B</b> for
+            video playback. Import media from <b>Options → Import Media</b> or
+            drag a supported file into the app. When asked, choose the deck to
+            load it into.
+          </p>
+          <div class="two-column">
+            <figure>
+              <img src="./images/guide/media-panel.png" alt="Media panel showing two media sources and playback controls" loading="lazy" />
+              <figcaption>Media panel with source controls</figcaption>
+            </figure>
+            <div>
+              <h3>Video output</h3>
+              <p>
+                Use the Program workbench to monitor video and its current
+                presentation content. The media panel can cast playback state
+                to the External Visualizer; use <b>Swap</b> to exchange media
+                sources A and B.
+              </p>
+              <p class="muted">
+                The media panel is for video playback; use the audio decks for
+                audio-only files.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="presentation">
+          <p class="eyebrow">05 / PRESENT</p>
+          <h2>Captions and teleprompter</h2>
+          <div class="two-column">
+            <div>
+              <h3>Captions</h3>
+              <p>
+                Import an <code>.srt</code> or <code>.vtt</code> subtitle file
+                to monitor its active and upcoming cue.
+              </p>
+              <figure>
+                <img src="./images/guide/caption-panel.png" alt="Captions panel displaying timed subtitle cues" loading="lazy" />
+                <figcaption>Captions panel</figcaption>
+              </figure>
+            </div>
+            <div>
+              <h3>Teleprompter Script Editor</h3>
+              <p>
+                Write lyrics, scripts, or notes, format them with the editor
+                tools, and preview the result. Save and reopen teleprompter
+                documents in the <code>.bbcx</code> format, then display them
+                in the Teleprompter panel.
+              </p>
+              <figure>
+                <img src="./images/guide/teleprompter-panel.png" alt="Teleprompter panel with slide controls" loading="lazy" />
+                <figcaption>Teleprompter panel</figcaption>
+              </figure>
+            </div>
+          </div>
+          <figure class="feature-image">
+            <img src="./images/guide/bbcode-designer.png" alt="Teleprompter Script Editor with formatting tools and a live preview" loading="lazy" />
+            <figcaption>Format scripts in the Teleprompter Script Editor</figcaption>
+          </figure>
+        </section>
+
+        <section id="looper">
+          <p class="eyebrow">06 / LOOP AND REVIEW</p>
+          <h2>Looper and waveform view</h2>
+          <div class="two-column">
+            <div>
+              <h3>Looper</h3>
+              <p>
+                Choose a loop pack from the selector in the Looper toolbar,
+                then trigger any of its 24 pads. The built-in Default pack is
+                available, and additional installed loop packs appear in the
+                selector.
+              </p>
+              <p>
+                Click a pad or press the key printed on it: <kbd>1</kbd>–<kbd>8</kbd>,
+                <kbd>Q</kbd>–<kbd>I</kbd>, or <kbd>A</kbd>–<kbd>K</kbd>.
+                Select <b>Stop All Loops</b> to stop them together; with the
+                Looper active, <kbd>Backspace</kbd> does the same.
+              </p>
+            </div>
+            <div>
+              <h3>Waveform Spectator</h3>
+              <p>
+                Review time-based tracks for Audio A–D and Video A–B. Use the
+                Zoom slider in the workbench toolbar to change the displayed
+                timeline scale.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="audio">
+          <p class="eyebrow">07 / MIX AND MONITOR</p>
+          <h2>Audio and surround controls</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Control</th><th>Use it to</th></tr></thead>
+              <tbody>
+                <tr><td>VU meter</td><td>Watch the output level and check for peaks.</td></tr>
+                <tr><td>Source and mixer</td><td>Adjust master, sampler, return, and individual source levels, plus pitch controls where available.</td></tr>
+                <tr><td>Preamp and compressor</td><td>Set input gain and reduce peaks before they reach the output.</td></tr>
+                <tr><td>Equalizer</td><td>Shape frequency bands across the audio signal.</td></tr>
+                <tr><td>Virtualizer, bass, and reverb</td><td>Change stereo width, low-frequency emphasis, or spatial character. Bass and reverb effects are for stereo audio.</td></tr>
+                <tr><td>Cutoff</td><td>Filter or fade audio for transitions and announcements.</td></tr>
+                <tr><td>Surround</td><td>Adjust channel levels manually, position audio with the panner, or inspect active channels in the spectator view.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Choose a surround view</h3>
+          <div class="image-grid">
+            <figure>
+              <img src="./images/guide/surround-manual.png" alt="Manual surround channel level controls" loading="lazy" />
+              <figcaption>Manual channel levels</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/guide/surround-panner.png" alt="Surround panner for positioning audio" loading="lazy" />
+              <figcaption>Panner</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/guide/surround-spectator.png" alt="Surround spectator showing speaker positions" loading="lazy" />
+              <figcaption>Spectator</figcaption>
+            </figure>
+          </div>
+          <p class="muted">
+            The app describes support for 2.1, 3.1, 5.1, and 7.1 channel
+            layouts. Actual output depends on the selected audio device and
+            system configuration. TrueSurround Emulation is intended to
+            up-mix stereo sources.
+          </p>
+          <div class="note">
+            <strong>Live input and recording</strong>
+            <p>
+              Select input devices for Return A or Return B in
+              <b>Settings → Audio → Input and Output</b>. The title-bar
+              Recorder controls can start, pause, resume, stop and render, or
+              discard a recording. In <b>Settings → Audio → Recording</b>,
+              choose the channel configuration and PCM bit depth; the limiter
+              and intro/outro audio watermark are optional.
+            </p>
+          </div>
+        </section>
+
+        <section id="show-control">
+          <p class="eyebrow">08 / RUN A SHOW</p>
+          <h2>Live show controls and OBS</h2>
+          <div class="workspace-grid">
+            <article class="card">
+              <h3>Events and countdown</h3>
+              <p>
+                Use <b>Add Event</b> to schedule an event with its date,
+                start/end times, and description. The workspace dashboard
+                displays the upcoming event and countdown.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Quick oscillator</h3>
+              <p>
+                Open <b>Oscillator</b> for the Emergency Alert, Default Beep,
+                and News Break tones.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Announcer and On Air</h3>
+              <p>
+                The Announcer panel sends a message to the external display.
+                Its text supports <code>%s</code> (sender),
+                <code>%r</code> (recipient), <code>%time</code>,
+                <code>%date</code>, and <code>%fn=ping</code> (ping sound).
+                The On Air control shows the local host and LAN addresses.
+              </p>
+            </article>
+            <article class="card">
+              <h3>OBS clock</h3>
+              <p>
+                Open the OBS Clock option, copy its URL into an OBS Browser
+                source, and optionally copy the supplied CSS to customize its
+                appearance. Disable <b>Local File</b> in the Browser source
+                properties so the widget can communicate with the app.
+              </p>
+            </article>
+          </div>
+          <p class="muted">
+            Image Show is also available in the workspace panels for importing
+            and displaying an image.
+          </p>
+        </section>
+
+        <section id="shortcuts">
+          <p class="eyebrow">09 / OPERATE</p>
+          <h2>Keyboard shortcuts</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+              <tbody>
+                <tr><td><kbd>F1</kbd></td><td>Open the user guide.</td></tr>
+                <tr><td><kbd>F8</kbd></td><td>Open Settings.</td></tr>
+                <tr><td><kbd>F9</kbd></td><td>Open the developer console.</td></tr>
+                <tr><td><kbd>F10</kbd></td><td>Toggle hotkey control.</td></tr>
+                <tr><td><kbd>F11</kbd></td><td>Toggle fullscreen.</td></tr>
+                <tr><td><kbd>Esc</kbd></td><td>Close dialogs or exit fullscreen.</td></tr>
+                <tr><td><kbd>Backspace</kbd></td><td>Stop playback for the active audio deck or looper.</td></tr>
+                <tr><td><kbd>Alt</kbd> + <kbd>1</kbd>–<kbd>6</kbd></td><td>Play or pause audio decks A–D and media decks A–B.</td></tr>
+                <tr><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd>–<kbd>6</kbd></td><td>Stop the corresponding deck.</td></tr>
+                <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1</kbd>–<kbd>6</kbd></td><td>Toggle looping on the corresponding deck.</td></tr>
+                <tr><td><kbd>Ctrl</kbd> + <kbd>+</kbd> / <kbd>-</kbd></td><td>Increase or decrease master volume. Hold <kbd>Shift</kbd> for larger steps.</td></tr>
+                <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd> / <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Save or save as in the Teleprompter Script Editor.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted">
+            Deck shortcuts are available when hotkey control is enabled. Some
+            shortcuts depend on the active workbench.
+          </p>
+        </section>
+
+        <section id="troubleshooting">
+          <p class="eyebrow">10 / HELP</p>
+          <h2>Troubleshooting</h2>
+          <details class="faq">
+            <summary>No sound buttons appear in the Sampler</summary>
+            <p>Install or update the separate sampler pack from the Sampler workbench, or download it from the linked SFX Pack releases page.</p>
+          </details>
+          <details class="faq">
+            <summary>I cannot hear playback</summary>
+            <p>Check that an output device is connected and selected, system volume is up, and the source or master channel is not muted. If the audio device changed while the app was open, restart the app and try again.</p>
+          </details>
+          <details class="faq">
+            <summary>Audio sounds choppy</summary>
+            <p>Open Settings → Audio → AudioContext Properties and review latency hint and sample-rate settings. Restart the app after changing these settings. Heavy CPU use or limited hardware can also affect realtime playback.</p>
+          </details>
+          <details class="faq">
+            <summary>Some visual effects look wrong in a virtual machine</summary>
+            <p>Enable 3D acceleration and install the virtual machine’s guest tools. Some virtual graphics adapters do not fully support WebGL 2.0 or GPU compositing.</p>
+          </details>
+          <details class="faq">
+            <summary>Where can I report a bug?</summary>
+            <p>Open an issue on the <a href="https://github.com/vjdyofficial/SoundEffectsStudio/issues">Sound Effects Studio GitHub repository</a> and include your app version and steps to reproduce it.</p>
+          </details>
+        </section>
+
+        <footer class="page-footer">
+          <a href="../../">VJDY Official Pictures</a>
+          <span>Sound Effects Studio documentation</span>
+          <a href="https://github.com/vjdyofficial/SoundEffectsStudio">Open-source project ↗</a>
+        </footer>
+      </main>
     </div>
   </body>
 </html>

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The TrueScene Studio user guide: edit photos, shape color, use masks, and export images and LUTs."
+    />
+    <link rel="icon" href="../../favicon.ico" />
+    <link rel="stylesheet" href="../../src/fonts.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>TrueScene Studio Guide | VJDY Official Pictures</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../../" aria-label="VJDY Official Pictures home">
+        <img src="../../assets/appicon/truescene.svg" alt="" />
+        <span>VJDY Official Pictures</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../explore.html">Explore</a>
+        <a href="https://github.com/vjdyofficial/TrueSceneStudio">GitHub</a>
+      </nav>
+    </header>
+
+    <div class="page">
+      <aside class="contents">
+        <p class="eyebrow">USER GUIDE</p>
+        <h2>TrueScene Studio</h2>
+        <nav aria-label="On this page">
+          <a href="#overview">Overview</a>
+          <a href="#get-started">Get started</a>
+          <a href="#workspace">The workspace</a>
+          <a href="#first-edit">Make your first edit</a>
+          <a href="#adjustments">Adjustments</a>
+          <a href="#selective">Local adjustments</a>
+          <a href="#presets-luts">Presets and LUTs</a>
+          <a href="#export">Export and print</a>
+          <a href="#formats">Supported files</a>
+          <a href="#troubleshooting">Troubleshooting</a>
+        </nav>
+        <a class="download-link" href="https://github.com/vjdyofficial/TrueSceneStudio/releases">
+          Get TrueScene Studio <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+
+      <main>
+        <section class="hero" id="overview">
+          <p class="eyebrow">PHOTO EDITING · COLOR · LUTs</p>
+          <h1>TrueScene Studio</h1>
+          <p class="intro">
+            A desktop photo editor for developing images, shaping color, and
+            creating reusable looks. Work with global and selective adjustments,
+            then export a finished image or a 3D color LUT.
+          </p>
+          <div class="hero-links">
+            <a class="button primary" href="#get-started">Start here</a>
+            <a class="button" href="https://github.com/vjdyofficial/TrueSceneStudio">View the project</a>
+          </div>
+          <div class="feature-row" aria-label="Highlights">
+            <span>RAW development</span>
+            <span>Selective editing</span>
+            <span>Color grading</span>
+            <span>3D LUT export</span>
+          </div>
+        </section>
+
+        <section id="get-started">
+          <p class="eyebrow">01 / SETUP</p>
+          <h2>Get started</h2>
+          <ol class="steps">
+            <li>
+              <strong>Download the Windows installer</strong>
+              <p>
+                Open the
+                <a href="https://github.com/vjdyofficial/TrueSceneStudio/releases">TrueScene Studio releases</a>
+                page and download the installer attached to a release.
+              </p>
+            </li>
+            <li>
+              <strong>Install and launch</strong>
+              <p>Run the installer, then open TrueScene Studio from the Start menu or desktop shortcut.</p>
+            </li>
+            <li>
+              <strong>Open a photo</strong>
+              <p>
+                Choose <b>Open photo</b>, or drag an image file into the app.
+                You can also open a photo from the library on the left.
+              </p>
+            </li>
+          </ol>
+          <div class="note">
+            <strong>Windows desktop app</strong>
+            <p>
+              The published installer is built for Windows. Check the release
+              notes for the requirements and changes for each version.
+            </p>
+          </div>
+        </section>
+
+        <section id="workspace">
+          <p class="eyebrow">02 / ORIENTATION</p>
+          <h2>The workspace</h2>
+          <div class="workspace-grid">
+            <article class="card">
+              <span class="card-index">A</span>
+              <h3>Photo library</h3>
+              <p>Browse photos and saved edits, and manage imported LUTs.</p>
+            </article>
+            <article class="card">
+              <span class="card-index">B</span>
+              <h3>Image stage</h3>
+              <p>Inspect the photo, pan and zoom, place local tools, and compare before and after.</p>
+            </article>
+            <article class="card">
+              <span class="card-index">C</span>
+              <h3>Adjustment panels</h3>
+              <p>Open a panel to adjust tone, color, detail, effects, depth of field, and perspective.</p>
+            </article>
+            <article class="card">
+              <span class="card-index">D</span>
+              <h3>Scopes</h3>
+              <p>Use the histogram, vectorscope, and CIE diagram as visual references while grading.</p>
+            </article>
+          </div>
+          <p class="muted">
+            Use the zoom controls to fit the image or set a zoom level. At
+            higher zoom, drag the image to pan. Toggle <b>Before / After</b>
+            and move its divider to compare your edit with the original.
+          </p>
+        </section>
+
+        <section id="first-edit">
+          <p class="eyebrow">03 / QUICK START</p>
+          <h2>Make your first edit</h2>
+          <ol class="steps">
+            <li><strong>Open a photo.</strong><p>Choose an image from your computer or the photo library.</p></li>
+            <li><strong>Balance the tone.</strong><p>In <b>Basic</b>, adjust Exposure, Contrast, Highlights, Shadows, Whites, and Blacks.</p></li>
+            <li><strong>Refine the color.</strong><p>Use <b>Color</b> for temperature, tint, vibrance, and saturation. Try <b>Color grading</b> for tonal color.</p></li>
+            <li><strong>Compare your result.</strong><p>Turn on <b>Before / After</b> and drag the split line to check detail and color.</p></li>
+            <li><strong>Save a copy.</strong><p>Open <b>Export</b>, choose your output options, then select <b>Save a copy</b>.</p></li>
+          </ol>
+          <div class="note">
+            <strong>Editing controls</strong>
+            <p>
+              Double-click a slider to reset it. Use the arrow keys to make
+              small adjustments; hold <kbd>Shift</kbd> with an arrow key for a
+              larger step. You can also enter a value in the number field.
+            </p>
+          </div>
+        </section>
+
+        <section id="adjustments">
+          <p class="eyebrow">04 / DEVELOP</p>
+          <h2>Adjustment panels</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Panel</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Basic</td><td>Exposure, contrast, highlights, shadows, whites, blacks, and brightness.</td></tr>
+                <tr><td>Color</td><td>Temperature, tint, vibrance, saturation, and LUT amount.</td></tr>
+                <tr><td>Color equalizer</td><td>Adjust hue, saturation, and luminance for selected color ranges; sample a color with the picker.</td></tr>
+                <tr><td>Color grading</td><td>Grade shadows, midtones, highlights, or the whole image with a color wheel and luminance controls.</td></tr>
+                <tr><td>Detail</td><td>Adjust sharpening or blur.</td></tr>
+                <tr><td>Effects</td><td>Shape glow, texture, grain, vignette, and dehaze.</td></tr>
+                <tr><td>Bloom and Halation</td><td>Control the strength and character of these highlight effects.</td></tr>
+                <tr><td>Chromatic aberration</td><td>Add and tune a chromatic-aberration effect.</td></tr>
+                <tr><td>Depth of field</td><td>Detect a subject for a depth mask, adjust blur and mask edges, or add depth points with the depth tool.</td></tr>
+                <tr><td>Lens blur</td><td>Place and tune a linear, elliptical, or point-depth blur region.</td></tr>
+                <tr><td>Perspective</td><td>Adjust vertical and horizontal tilt, rotation, and scale.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted">
+            The crop and red-eye tools are available from the tool buttons above
+            the adjustment panels. Some effects have an <b>On</b> switch in
+            their panel heading.
+          </p>
+        </section>
+
+        <section id="selective">
+          <p class="eyebrow">05 / TARGETED EDITS</p>
+          <h2>Local adjustments</h2>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Selective points</h3>
+              <p>
+                Choose the point tool, click the image to add a point, then
+                adjust its radius, brightness, contrast, saturation, or
+                structure in the <b>Selective</b> panel.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Depth points</h3>
+              <p>
+                Choose the depth tool and click to add a depth point. Set its
+                depth, then tune the blur and mask controls in
+                <b>Depth of field</b>.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Lens blur placement</h3>
+              <p>
+                Choose the lens tool and click the image to place the blur
+                center. Select a blur mode and refine the shape and transition
+                in <b>Lens blur</b>.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Crop and red eye</h3>
+              <p>
+                Select <b>Crop</b> to choose a freeform or preset aspect ratio.
+                Use <b>Red Eye</b> to place and tune corrections on the image.
+              </p>
+            </article>
+          </div>
+          <p class="muted">
+            Click the active tool again to turn it off. Remove individual points
+            from their adjustment panel.
+          </p>
+        </section>
+
+        <section id="presets-luts">
+          <p class="eyebrow">06 / REUSE A LOOK</p>
+          <h2>Presets and LUTs</h2>
+          <h3>Save and share presets</h3>
+          <p>
+            Open the preset manager to save your current adjustments, apply a
+            saved preset, or remove one. Use <b>Save as file</b> and
+            <b>Open from file</b> to exchange TrueScene <code>.tsc</code>
+            preset files.
+          </p>
+          <h3>Import and export color LUTs</h3>
+          <p>
+            Load a <code>.cube</code> file to add it to the LUT library, then
+            choose the LUT and tune its amount in <b>Color</b>. Export a 3D LUT
+            with <b>Export .cube</b>. Dragging a <code>.cube</code> file into
+            the app also imports it.
+          </p>
+          <h3>Import a Google Camera LMC config</h3>
+          <p>
+            TrueScene can import supported Google Camera LMC configurations and
+            save their mapped color settings as presets. Camera-specific
+            settings may not map to TrueScene adjustments.
+          </p>
+        </section>
+
+        <section id="export">
+          <p class="eyebrow">07 / FINISH</p>
+          <h2>Export and print</h2>
+          <p>
+            Open <b>Export</b> to choose an output size, optional crop-to-size,
+            file format, color space, and metadata handling. The export panel
+            can also add a logo, text, or date watermark, and save directly to a
+            selected folder. Use the preview to check the export layout before
+            saving.
+          </p>
+          <div class="callout-grid">
+            <div class="callout">
+              <span class="eyebrow">IMAGE EXPORT</span>
+              <h3>JPEG or PNG</h3>
+              <p>
+                Save a processed copy as JPEG or PNG. The original photo is not
+                overwritten. Metadata options apply to supported exports.
+              </p>
+            </div>
+            <div class="callout">
+              <span class="eyebrow">BATCH EXPORT</span>
+              <h3>Process a queue</h3>
+              <p>
+                Add multiple images to the export queue, choose whether each
+                uses its saved edits, a preset, or no adjustments, then export
+                to a destination folder.
+              </p>
+            </div>
+            <div class="callout">
+              <span class="eyebrow">COLOR PROOF</span>
+              <h3>Preview output profiles</h3>
+              <p>
+                Soft proofing previews selected RGB output profiles on screen.
+                It is a viewing aid and does not change the pixels in exported
+                images or LUTs.
+              </p>
+            </div>
+            <div class="callout">
+              <span class="eyebrow">PRINT</span>
+              <h3>Prepare a print layout</h3>
+              <p>
+                Use the print controls to arrange a photo on a page and print
+                or save a PDF, depending on the available system print options.
+              </p>
+            </div>
+          </div>
+          <div class="note">
+            <strong>Color-management note</strong>
+            <p>
+              Soft proofing uses built-in RGB profile approximations and assumes
+              an sRGB display. It is not ICC monitor management or a full print
+              proof. Review <a href="https://github.com/vjdyofficial/TrueSceneStudio/blob/main/SOFT_PROOFING.md">the soft-proofing notes</a>
+              for details and limitations.
+            </p>
+          </div>
+        </section>
+
+        <section id="formats">
+          <p class="eyebrow">08 / FILES</p>
+          <h2>Supported files</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Use</th><th>Formats</th></tr></thead>
+              <tbody>
+                <tr><td>Photos</td><td>Common image formats supported by the app, plus the RAW formats listed below.</td></tr>
+                <tr><td>Camera RAW</td><td><code>.dng</code>, <code>.nef</code>, <code>.nrw</code>, <code>.cr2</code>, <code>.cr3</code>, <code>.crw</code>, <code>.arw</code>, <code>.raf</code>, <code>.orf</code>, <code>.rw2</code>, <code>.pef</code>, <code>.srw</code>, <code>.raw</code>, <code>.rwl</code>, <code>.3fr</code>, <code>.iiq</code></td></tr>
+                <tr><td>Adjustment presets</td><td><code>.tsc</code></td></tr>
+                <tr><td>3D color LUTs</td><td><code>.cube</code></td></tr>
+                <tr><td>Google Camera configs</td><td><code>.lmc</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted">
+            Camera RAW files are decoded by the bundled RAW engine. Results can
+            vary by camera model and source file.
+          </p>
+        </section>
+
+        <section id="troubleshooting">
+          <p class="eyebrow">09 / HELP</p>
+          <h2>Troubleshooting</h2>
+          <details class="faq">
+            <summary>A photo will not open</summary>
+            <p>Check that the file is a supported image or RAW format and that it is readable. Try opening a copy of the file.</p>
+          </details>
+          <details class="faq">
+            <summary>Subject detection did not complete</summary>
+            <p>Subject detection runs for depth-of-field masking. If it fails, check the app console for the reported error; you can still adjust depth manually with depth points.</p>
+          </details>
+          <details class="faq">
+            <summary>A LUT will not load</summary>
+            <p>TrueScene expects a complete 3D <code>.cube</code> LUT. Confirm that the file includes a valid <code>LUT_3D_SIZE</code> and the corresponding color entries.</p>
+          </details>
+          <details class="faq">
+            <summary>Where can I report a bug?</summary>
+            <p>Open an issue on the <a href="https://github.com/vjdyofficial/TrueSceneStudio/issues">TrueScene Studio GitHub repository</a> and include the app version and steps to reproduce it.</p>
+          </details>
+        </section>
+
+        <footer class="page-footer">
+          <a href="../../">VJDY Official Pictures</a>
+          <span>TrueScene Studio documentation</span>
+          <a href="https://github.com/vjdyofficial/TrueSceneStudio">Open-source project ↗</a>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
